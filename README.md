@@ -61,7 +61,7 @@ PostgreSQL installed and running
 
 Step 1 — Clone the Repository
 bash
-git clone https://github.com/YOUR_USERNAME/store-rating-app.git
+git clone https://github.com/sonmansi29-cell/store-rating.git
 cd store-rating-app
 
 Step 2 — Setup the Database
